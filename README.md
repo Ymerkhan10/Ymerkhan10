@@ -23,21 +23,21 @@
 
 ## 01. whoami
 
-```typescript
+```ts
 const ymerkhan10 = {
   github: "@ymerkhan10",
-  role: "✏️ your role",
-  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
-  currently: "✏️ your currently",
+  role: "Builder & Creative Technologist", // swap for your main title
+  aka: ["Mewtwo", "Tech Angel", "Famous Baddie", "Emily"],
+  currently: "Shipping weird, useful stuff at the edge of tech",
   interests: [
     "Consumer Technology",
     "AI & Creative Technology",
     "3D Wearable Fashion",
     "Onchain Products",
-    "Neurotechnology"
+    "Neurotechnology",
   ],
   languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
-  philosophy: "Make useful things, then make them fun and fundable."
+  philosophy: "Make useful things, then make them fun and fundable.",
 };
 ```
 
