@@ -4,6 +4,7 @@
 
 <br/>
 
+<a href="https://ymerkhan10.github.io/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=07050C" alt="Portfolio Website" /></a>
 <a href="https://github.com/Ymerkhan10"><img src="https://img.shields.io/badge/GitHub-Ymerkhan10-743C91?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.instagram.com/ymerkhan/"><img src="https://img.shields.io/badge/Instagram-ymerkhan-07050C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <img src="https://komarev.com/ghpvc/?username=Ymerkhan10&label=PROFILE+VIEWS&color=743C91&style=for-the-badge" alt="Profile views" />
@@ -127,7 +128,7 @@ Open to collaborations across **3D & dynamic websites**, **app development**, **
 
 <br/>
 
-<a href="https://github.com/Ymerkhan10">GitHub</a> · <a href="https://www.instagram.com/ymerkhan/">Instagram</a>
+<a href="https://ymerkhan10.github.io/">Portfolio</a> · <a href="https://github.com/Ymerkhan10">GitHub</a> · <a href="https://www.instagram.com/ymerkhan/">Instagram</a>
 
 <br/><br/>
 
