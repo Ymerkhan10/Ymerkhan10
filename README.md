@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=22&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=65&lines=Hi%2C+I'm+Umer+Khan+(%40Ymerkhan10)+%F0%9F%91%8B;Web+Developer+%26+Web+Designer;App+Developer;Video+Editor+%26+Graphic+Designer;Excel+%26+Microsoft+365+Expert" width="100%" alt="Animated introduction: Umer Khan - Web Developer, Web Designer, App Developer, Video Editor, Graphic Designer, Excel and Microsoft 365 Expert" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=22&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=65&lines=Hi%2C+I'm+Umer+Khan+(%40Ymerkhan10)+%F0%9F%91%8B;3D+Animation+%26+Dynamic+Web+Developer;Web+Designer+%C2%B7+App+Developer+%C2%B7+Graphic+Designer;Video+Editor+%C2%B7+Excel+%26+Microsoft+365+Expert;SEO%2C+Local+SEO+%26+Paid+SEO+Specialist;Lead+Generation+%C2%B7+Meta+Ads+%C2%B7+Social+Media+Marketing" width="100%" alt="Animated introduction: Umer Khan - 3D & Dynamic Web Developer, Designer, App Developer, Video Editor, Excel & M365 Expert, SEO, Lead Generation, Meta Ads, and Social Media Marketing" />
 
 <br/>
 
@@ -18,20 +18,31 @@
 const umerKhan = {
   name: "Umer Khan",
   github: "@Ymerkhan10",
-  roles: [
-    "Web Developer",
-    "Web Designer",
-    "App Developer",
-    "Video Editor",
-    "Graphic Designer",
+  webAndApps: [
+    "3D Animation Websites",
+    "Dynamic Websites",
+    "Web Design & Development",
+    "App Development",
+  ],
+  creativeAndOffice: [
+    "Video Editing",
+    "Graphic Design",
     "Excel Expert",
     "Microsoft 365 Expert",
   ],
-  focus: "Building websites & apps, creating visual & video content, and delivering Excel/Microsoft 365 solutions.",
+  growthAndMarketing: [
+    "SEO",
+    "Local SEO",
+    "Paid SEO",
+    "Lead Generation",
+    "Meta Ads Expert",
+    "Social Media Marketing",
+  ],
+  focus: "Combining interactive web & app engineering, creative media, Microsoft 365 systems, and measurable growth marketing.",
 };
 ```
 
-I combine **development, creative design, and productivity systems**—building websites and apps, producing video edits and graphic design, and solving workflows as an **Excel & Microsoft 365 expert**.
+I bring together **interactive web & app development**, **visual design & video editing**, **Excel / Microsoft 365 productivity**, and **performance marketing**—from 3D animated and dynamic websites to SEO, lead generation, and Meta Ads.
 
 ---
 
@@ -41,28 +52,28 @@ I combine **development, creative design, and productivity systems**—building 
 <tr>
 <td width="50%" valign="top">
 
-### Web Development & Design
-Designing modern, responsive layouts and building clean, functional websites.
+### 3D, Dynamic Web & App Dev
+Building interactive **3D animation websites**, **dynamic websites**, modern UI/web design, and custom applications.
 
 </td>
 <td width="50%" valign="top">
 
-### App Development
-Writing code to build practical, user-friendly applications from concept to working product.
+### Video Editing & Graphic Design
+Crafting engaging video edits, strong pacing, cohesive branding, thumbnails, and high-converting visual creatives.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Video Editing & Graphic Design
-Crafting engaging video edits, strong pacing, cohesive branding visuals, thumbnails, and UI graphics.
+### SEO & Paid Growth Marketing
+Driving qualified traffic and leads through **SEO**, **Local SEO**, **Paid SEO**, **Lead Generation**, **Meta Ads**, and **Social Media Marketing**.
 
 </td>
 <td width="50%" valign="top">
 
 ### Excel & Microsoft 365
-Building structured spreadsheets, formulas, automation, dashboards, and streamlined Microsoft 365 workflows.
+Building structured spreadsheets, advanced formulas, automation, dashboards, and streamlined **Microsoft 365** workflows.
 
 </td>
 </tr>
@@ -70,17 +81,25 @@ Building structured spreadsheets, formulas, automation, dashboards, and streamli
 
 ---
 
-## 03. Core Skills
+## 03. Core Skills & Specialties
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Web_Development-07050C?style=for-the-badge" alt="Web Development" />
-<img src="https://img.shields.io/badge/Web_Design-743C91?style=for-the-badge" alt="Web Design" />
-<img src="https://img.shields.io/badge/App_Development-3D0F3F?style=for-the-badge" alt="App Development" />
+<img src="https://img.shields.io/badge/3D_Animation_Websites-07050C?style=for-the-badge" alt="3D Animation Websites" />
+<img src="https://img.shields.io/badge/Dynamic_Websites-743C91?style=for-the-badge" alt="Dynamic Websites" />
+<img src="https://img.shields.io/badge/Web_Design_%26_Dev-3D0F3F?style=for-the-badge" alt="Web Design and Development" />
+<img src="https://img.shields.io/badge/App_Development-07050C?style=for-the-badge" alt="App Development" />
 <img src="https://img.shields.io/badge/Video_Editing-743C91?style=for-the-badge" alt="Video Editing" />
-<img src="https://img.shields.io/badge/Graphic_Design-07050C?style=for-the-badge" alt="Graphic Design" />
-<img src="https://img.shields.io/badge/Excel_Expert-3D0F3F?style=for-the-badge" alt="Excel Expert" />
-<img src="https://img.shields.io/badge/Microsoft_365_Expert-743C91?style=for-the-badge" alt="Microsoft 365 Expert" />
+<img src="https://img.shields.io/badge/Graphic_Design-3D0F3F?style=for-the-badge" alt="Graphic Design" />
+<img src="https://img.shields.io/badge/Excel_%26_Microsoft_365_Expert-07050C?style=for-the-badge" alt="Excel and Microsoft 365 Expert" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/SEO_%26_Local_SEO-743C91?style=for-the-badge" alt="SEO and Local SEO" />
+<img src="https://img.shields.io/badge/Paid_SEO-3D0F3F?style=for-the-badge" alt="Paid SEO" />
+<img src="https://img.shields.io/badge/Lead_Generation-07050C?style=for-the-badge" alt="Lead Generation" />
+<img src="https://img.shields.io/badge/Meta_Ads_Expert-743C91?style=for-the-badge" alt="Meta Ads Expert" />
+<img src="https://img.shields.io/badge/Social_Media_Marketing-3D0F3F?style=for-the-badge" alt="Social Media Marketing" />
 
 </div>
 
@@ -104,7 +123,7 @@ Building structured spreadsheets, formulas, automation, dashboards, and streamli
 
 ## 05. Let's Connect
 
-Open to collaborations across **web & app development**, **graphic design & video editing**, and **Excel / Microsoft 365**.
+Open to collaborations across **3D & dynamic websites**, **app development**, **video & graphic design**, **Excel / Microsoft 365**, and **SEO, Meta Ads & social media marketing**.
 
 <br/>
 
